@@ -2,38 +2,46 @@
 
 ### 💻 CSE (Cybersecurity) Student | Web Developer | Tech Enthusiast
 
-I'm a third-year Computer Science Engineering student specializing in Cybersecurity at G.H. Raisoni College of Engineering, Nagpur.
+I'm a third-year Computer Science Engineering student specializing in Cybersecurity at G.H. Raisoni College of Engineering, Nagpur. I'm passionate about technology, software development, and exploring innovative ideas that solve real-world problems.
 
-I enjoy exploring new technologies, developing websites, solving problems, and building practical solutions that create real-world impact.
+I have hands-on experience in web development, problem-solving, and building technology-driven projects. I enjoy exploring new technologies, collaborating with teams, participating in hackathons, and transforming creative ideas into practical solutions.
 
-### 🚀 What I'm Interested In
+### 🛠️ Technical Interests
+- Web Development
+- Cybersecurity
+- Artificial Intelligence & Machine Learning
+- Internet of Things (IoT)
+- Software Development
 
-- 🌐 Web Development
-- 🔐 Cybersecurity
-- 🤖 Artificial Intelligence & Machine Learning
-- 📡 Internet of Things (IoT)
-- 💡 Building innovative and impactful projects
-
-### 🛠️ Projects I've Worked On
+### 🚀 Projects
 
 **1. AI & IoT-Based Groundwater Management System**
+- Worked on hardware development and website integration for an IoT-based groundwater monitoring solution.
+- Focused on connecting the hardware system with a website to display and monitor groundwater-related data.
 
-Worked on the hardware component and developed a website to connect and present data from the groundwater monitoring system.
+**2. BharatBot – Travel & Tourism Website**
+- Developed a travel and tourism website focused on showcasing the cultural heritage, tourist destinations, and experiences of Jharkhand.
+- Includes destination information, interactive features, and a user-friendly interface to promote tourism.
 
-**2. Vijay Sarthi – Arjuna**
+**3. E-Commerce Website**
+- Developed an e-commerce website with a focus on product presentation and user-friendly navigation.
+- Explored frontend development and essential online shopping website functionalities.
 
-Developed a website to track team progress, showcase team members, and share event-related updates.
+**4. Vijay Sarthi – Arjuna**
+- Developed a website to track team progress, showcase team members, and share event-related updates.
+- Focused on creating an organized platform for team coordination and progress tracking.
 
-### 🌱 Currently
-
-- Improving my development and problem-solving skills.
+### 🌱 Currently Learning
+- Strengthening my web development skills.
 - Exploring cybersecurity and emerging technologies.
-- Working on practical projects and collaborating with others.
-- Looking forward to contributing to meaningful tech initiatives.
+- Improving my problem-solving and programming abilities.
+- Building practical projects and exploring new development opportunities.
+
+### 🎯 My Goal
+To continuously learn, build meaningful projects, collaborate with passionate developers, and contribute to innovative technology solutions.
 
 ### 🤝 Let's Connect!
+- LinkedIn: https://www.linkedin.com/in/pari-jaiswal-64034b325/
+- GitHub: https://github.com/parijaiswal0708
 
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/pari-jaiswal-64034b325/)
-- GitHub: [@parijaiswal0708](https://github.com/parijaiswal0708)
-
-*Always curious, always learning, always building!* ✨
+**Always curious, always learning, always building!** ✨
