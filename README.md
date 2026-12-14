@@ -37,6 +37,11 @@ I have hands-on experience in web development, problem-solving, and building tec
 - Added features like score tracking, undo, restart, sound controls, and winning animations.
 - Focused on creating an attractive, responsive, and user-friendly gaming experience.
 
+**6. Taskora – To-Do List App**
+- Built a responsive task management app using HTML, CSS, and JavaScript.
+- Added features to create, edit, delete, and track daily tasks.
+- Designed a clean dashboard to monitor completed and pending tasks.
+- 
 ### 🌱 Currently Learning
 - Strengthening my web development skills.
 - Exploring cybersecurity and emerging technologies.
