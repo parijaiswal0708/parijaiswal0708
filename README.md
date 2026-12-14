@@ -31,6 +31,12 @@ I have hands-on experience in web development, problem-solving, and building tec
 - Developed a website to track team progress, showcase team members, and share event-related updates.
 - Focused on creating an organized platform for team coordination and progress tracking.
 
+**5. Connect Four Game**
+- Developed an interactive two-player Connect Four game using HTML, CSS, and JavaScript.
+- Implemented game logic for player turns, disc placement, and automatic win detection in horizontal, vertical, and diagonal directions.
+- Added features like score tracking, undo, restart, sound controls, and winning animations.
+- Focused on creating an attractive, responsive, and user-friendly gaming experience.
+
 ### 🌱 Currently Learning
 - Strengthening my web development skills.
 - Exploring cybersecurity and emerging technologies.
